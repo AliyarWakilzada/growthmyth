@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Articles - GrowthMyth</title>
+</head>
+<body>
+
+    <h1>All Articles</h1>
+
+    <a href="/">Back to Home</a>
+
+    <hr>
+
+    {% for article in articles %}
+        <h2>{{ article.title }}</h2>
+        <p>{{ article.content }}</p>
+        <hr>
+    {% empty %}
+        <p>No articles available.</p>
+    {% endfor %}
+
+</body>
+</html>
